@@ -1,0 +1,243 @@
+/* width */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 5px grey;
+    border-radius: 5px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: rgb(68, 67, 67);
+    border-radius: 5px;
+}
+
+@font-face {
+    font-family: EDI_custom_font;
+    src: url(../public/Raleway-Medium.ttf);
+}
+
+body {
+    font-family: EDI_custom_font !important;
+}
+
+
+.css-1eaa915-MuiButtonBase-root-MuiPaginationItem-root {
+    color: var(--dynamic-color, initial-color) !important;
+}
+
+.css-xex1up-MuiPaginationItem-root {
+    color: var(--dynamic-color, initial-color) !important;
+}
+
+.css-1eaa915-MuiButtonBase-root-MuiPaginationItem-root.Mui-selected {
+    color: #fff !important;
+}
+
+.css-h125yc-MuiButtonBase-root-MuiIconButton-root {
+    color: gray !important;
+}
+
+.css-1wwfkq7-MuiList-root {
+    background-color: var(--dynamic-background-color, initial-color) !important;
+}
+
+/* .css-1ps6pg7-MuiPaper-root {
+    background: linear-gradient(195deg, #49a3f1, #1A73E8) !important;
+}
+
+.css-1qoy8mm-MuiButtonBase-root-MuiMenuItem-root {
+    color: #fff !important;
+} */
+
+.css-6cmau2-MuiTypography-root {
+    font-size: 1rem !important;
+}
+
+.css-ihtmg6-MuiButtonBase-root-MuiTab-root.Mui-selected {
+    background: linear-gradient(195deg, #49a3f1, #1A73E8) !important;
+    color: #fff !important;
+}
+
+.css-14k1c67-MuiButtonBase-root-MuiTab-root.Mui-selected {
+    background: linear-gradient(195deg, #49a3f1, #1A73E8) !important;
+    color: #fff !important;
+}
+
+.css-uk4jy3-MuiFormLabel-root-MuiInputLabel-root {
+    line-height: 1 !important;
+}
+
+.css-6cmau2-MuiTypography-root {
+    font-size: 0.96rem !important;
+}
+
+.css-dayk5-MuiDataGrid-root .MuiDataGrid-columnHeader:focus,
+.css-dayk5-MuiDataGrid-root .MuiDataGrid-cell:focus {
+    outline: none !important;
+}
+
+.css-dayk5-MuiDataGrid-root .MuiDataGrid-columnHeader:focus-within,
+.css-dayk5-MuiDataGrid-root .MuiDataGrid-cell:focus-within {
+    outline: none !important;
+    outline-width: 0px !important;
+    outline-offset: 0px !important;
+}
+
+.p-fileupload .p-fileupload-buttonbar .p-button {
+    padding: 5px 10px !important;
+    font-size: 13px !important;
+    margin-right: 9px !important;
+    border-radius: 7px !important;
+}
+
+/* img,
+svg {
+    margin-right: 5px !important;
+} */
+
+.p-button .p-button-label {
+    font-weight: 500 !important;
+    margin-inline: 5px !important;
+}
+
+.p-icon .p-button-icon .p-clickable .p-button-icon-left {
+    font-size: small !important;
+}
+
+.p-fileupload.p-fileupload-advanced .p-message {
+    font-size: 12px !important;
+    padding-inline: 10px !important;
+    margin: 10px;
+}
+
+.p-fileupload-content {
+    background-color: transparent !important;
+}
+
+
+
+/* Toggle Button Css */
+
+.toggle-container {
+    --active-color: #1868e3;
+    --inactive-color: #d3d3d6;
+    position: relative;
+    aspect-ratio: 292 / 142;
+    height: 1em;
+}
+
+.toggle-input {
+    appearance: none;
+    margin: 0;
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+.toggle {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+.toggle-background {
+    fill: var(--inactive-color);
+    transition: fill .4s;
+}
+
+.toggle-input:checked+.toggle .toggle-background {
+    fill: var(--active-color);
+}
+
+.toggle-circle-center {
+    transform-origin: center;
+    transition: transform .6s;
+}
+
+.toggle-input:checked+.toggle .toggle-circle-center {
+    transform: translateX(150px);
+}
+
+.toggle-circle {
+    transform-origin: center;
+    transition: transform .45s;
+    backface-visibility: hidden;
+}
+
+.toggle-circle.left {
+    transform: scale(1);
+}
+
+.toggle-input:checked+.toggle .toggle-circle.left {
+    transform: scale(0);
+}
+
+.toggle-circle.right {
+    transform: scale(0);
+}
+
+.toggle-input:checked+.toggle .toggle-circle.right {
+    transform: scale(1);
+}
+
+.toggle-icon {
+    transition: fill .4s;
+}
+
+.toggle-icon.on {
+    fill: var(--inactive-color);
+}
+
+.toggle-input:checked+.toggle .toggle-icon.on {
+    fill: #fff;
+}
+
+.toggle-icon.off {
+    fill: #eaeaec;
+}
+
+.toggle-input:checked+.toggle .toggle-icon.off {
+    fill: var(--active-color);
+}
+
+.download_icon {
+    cursor: pointer;
+}
+
+.download_icon:hover {
+    transform: scale(1.1);
+}
+
+.p-fileupload .p-fileupload-buttonbar .p-button {
+    background: linear-gradient(195deg, #49a3f1, #1A73E8)
+}
+
+.css-4udrqp-MuiFormLabel-root-MuiInputLabel-root {
+    line-height: normal !important;
+    margin-top: -3.5px !important;
+}
+
+.css-kcq757-MuiPaper-root-MuiDrawer-paper {
+    width: 20rem !important;
+}
+
+.p-column-title {
+    margin-right: 15px !important;
+}
+
+.css-t89xny-MuiDataGrid-columnHeaderTitle {
+    margin-right: 10px !important;
+}
+
+label{
+    height: 20px !important;
+}
